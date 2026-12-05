@@ -30,3 +30,6 @@ prompts/         the three prompts, copy and paste
 Read `raw/about-me.md` before you trust it. Whatever sits in raw is what both AIs treat as true about you. Delete anything wrong or private.
 
 Made by Henry Chua, Zero Context. MIT licence.
+
+## The guide
+[guide/one-memory-guide.pdf](guide/one-memory-guide.pdf): the 7-page walkthrough with screenshots and every prompt.
