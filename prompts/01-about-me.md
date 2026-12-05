@@ -1,0 +1,1 @@
+Write down everything you know about me: my work, my goals, the projects I am on, the people I work with, the tools I use, how I like answers written, and anything I have asked you to remember. Use Markdown with a heading per topic and short bullet points. Leave out anything you are only guessing.

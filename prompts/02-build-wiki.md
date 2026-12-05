@@ -1,0 +1,1 @@
+Read CLAUDE.md in this folder, then read every file in raw/. Build a wiki in wiki/: one page per topic, linked with [[links]], each ending with a Sources list of the raw notes it came from. Update wiki/index.md. Do not change anything in raw/. When two notes disagree, list both under Open questions. When you finish, tell me which pages you made and what you were unsure about.
